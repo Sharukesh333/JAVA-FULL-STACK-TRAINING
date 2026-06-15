@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .cls1{
+            display: flex;
+            gap: 10px;
+            justify-content: space-evenly;
+        }
+    </style>
+</head>
+<script>
+    function C1(){
+        alert("single clicked");
+    }
+    function C2(){
+        alert("Double clicked");
+    }
+    function C3(){
+        alert("Mouseevent clicked ");
+    }
+    function C4(){
+        alert("mouseout clicked");
+    }
+    function C5(){
+        alert("mousedown clicked");
+    }
+    function C6 (){
+        alert("mouseup clicked");
+    }
+    function C7(){
+        alert("focus clicked");
+    }
+    function C8(){
+        alert("blur clicked");
+    }
+</script>
+<body>
+    <div class="cls1">
+
+        <button onclick="C1()">1 clk</button>
+        <button ondblclick="C2()">2 clk</button>
+        <button onmouseover="C3()">Mouseevent</button>
+        <button onmouseout="C4()">mouseout</button>
+        <button onmousedown="C5()">mousedown</button>
+        <button onmouseup="C6()">mouseup</button>
+        <button onfocus="C7()">focus</button>
+        <button onblur="C8()">blur</button>
+
+    </div>
+    
+</body>
+</html>
